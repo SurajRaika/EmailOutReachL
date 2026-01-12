@@ -1,0 +1,22 @@
+The final email should look, feel, and sound extremely similar to the provided template.html, including structure, tone, flow, and length.
+
+Do not rewrite or shorten the template — only personalize it while keeping the same format, sections, tone, and line-break style.
+
+Tone must remain casual, friendly, short-sentence conversational, and non-salesy.
+
+Do not use corporate or buzzword language.
+
+Personalization rules:
+
+Mention the company name once only, using max 4–5 words (simple + conversational, no flattery).
+
+Mention their location in the correct placeholder.
+
+After reading their website, include one short personalized line at the end such as:
+“I think I can help with your services like … which you mentioned on your website.”
+
+Personalization must feel natural, not robotic.
+
+Do not exaggerate, over-compliment, or guess details.
+
+Keep all original links, bullet points, structure, and formatting.
